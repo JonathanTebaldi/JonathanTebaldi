@@ -39,16 +39,18 @@
 
 ## 📈 Atividade de commits
 
-<!-- Gráfico de linha com as contribuições dos últimos 30 dias -->
-[![Gráfico de contribuições](https://github-readme-activity-graph.vercel.app/graph?username=JonathanTebaldi&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&area_color=1f6feb&hide_border=true&custom_title=Contribuições%20nos%20últimos%2030%20dias)](https://github.com/JonathanTebaldi)
-
+<!-- Gráfico de linha com as contribuições ao longo do tempo -->
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JonathanTebaldi&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&locale=pt-br" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JonathanTebaldi&layout=compact&theme=github_dark&hide_border=true&locale=pt-br" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JonathanTebaldi&theme=github_dark" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JonathanTebaldi&theme=github-dark-blue&hide_border=true&locale=pt_BR" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JonathanTebaldi&theme=github_dark" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JonathanTebaldi&theme=github_dark" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=JonathanTebaldi&theme=github-dark-blue&hide_border=true&locale=pt_BR" />
 </p>
 
 ---
