@@ -1,28 +1,68 @@
-### Olá! Eu sou o Jonathan Tebaldi 👋
+<!-- ✏️ AJUSTE: tudo que está entre comentários como este não aparece no GitHub. Pode apagar depois. -->
 
-- Formado em Análise e desenvolvimento de Sistemas - (FEMA)
-- Pós Graduando Arquitetura e Desenvolvimento JAVA -(FIAP)
-- Analista de infraestrutura em redes (Rede Pax Pneus)
+<h1 align="center">Olá, eu sou o Jonathan Tebaldi 👋</h1>
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jonathan_tebaldi?igsh=Z2JwOGFvZ2cwODV1)
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonathan-tebaldi-1b0a03245/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)]()
+<!-- ✏️ AJUSTE: seu cargo/foco principal -->
+<p align="center"><b>Desenvolvedor Java Back-end</b> · Spring Boot · Kafka · Arquitetura de Software</p>
 
-![Jonathan GitHub stats](https://github-readme-stats.vercel.app/api?username=jonathantebaldi&show_icons=true&theme=radical)
+<p align="center">
+  <a href="https://www.linkedin.com/in/jonathan-tebaldi-1b0a03245/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <!-- ✏️ AJUSTE: troque SEU_EMAIL pelo seu e-mail -->
+  <a href="mailto:SEU_EMAIL@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <!-- ✏️ AJUSTE: troque SEU_USUARIO pelo seu @ do Instagram (ou apague esta linha) -->
+  <a href="https://www.instagram.com/SEU_USUARIO/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=JonathanTebaldi&color=0A66C2&style=for-the-badge&label=VISITAS" />
+</p>
 
-## Tecnologias que eu uso no meu dia
-<div style="display: inline_block">
-  <div style="display: inline_block"><br>
-  <img align="center" alt="Java" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg">
-  <img align="center" alt="Spring" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg">
-  <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Figma" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg">
-  <img align="center" alt="Flutter" height="30" width="40" src="https://raw.githubusercontent.com/dnfield/flutter_svg/7d374d7107561cbd906d7c0ca26fef02cc01e7c8/example/assets/flutter_logo.svg?sanitize=true">
-  <img align="center" alt="C++" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg">
-</div>
-  
-</div><br/>
+---
 
-[![Gráfico](https://github-readme-activity-graph.vercel.app/graph?username=JonathanTebaldi&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true)](https://github.com/JonathanTebaldi)
+## 🧑‍💻 Sobre mim
+
+<!-- ✏️ AJUSTE: edite os itens abaixo como quiser -->
+- 🎓 Formado em **Análise e Desenvolvimento de Sistemas** — FEMA
+- 📚 Pós-graduando em **Arquitetura e Desenvolvimento Java** — FIAP
+- 🌐 Analista de Infraestrutura de Redes na **Rede Pax Pneus**
+- 🔭 Estudando atualmente: **microsserviços, mensageria com Kafka e Docker**
+- 🎯 Objetivo: atuar como **Desenvolvedor Back-end Java**
+- 📍 Assis - SP
+
+---
+
+## 🛠️ Tecnologias
+
+<!-- ✏️ AJUSTE: adicione/remova ícones na lista "i=". Nomes disponíveis em https://skillicons.dev -->
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring,kafka,docker,mysql,postgres,git,github,js,html,css,flutter,cpp,figma&perline=14" />
+</p>
+
+---
+
+## 📈 Atividade de commits
+
+<!-- Gráfico de linha com as contribuições dos últimos 30 dias -->
+[![Gráfico de contribuições](https://github-readme-activity-graph.vercel.app/graph?username=JonathanTebaldi&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&area_color=1f6feb&hide_border=true&custom_title=Contribuições%20nos%20últimos%2030%20dias)](https://github.com/JonathanTebaldi)
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JonathanTebaldi&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&locale=pt-br" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JonathanTebaldi&layout=compact&theme=github_dark&hide_border=true&locale=pt-br" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JonathanTebaldi&theme=github-dark-blue&hide_border=true&locale=pt_BR" />
+</p>
+
+---
+
+## 🚀 Projetos em destaque
+
+<!-- ✏️ AJUSTE: se renomear os repositórios, atualize os links. Ajuste as descrições. -->
+| Projeto | Descrição | Stack |
+|---|---|---|
+| [Backend-gymmanagment](https://github.com/JonathanTebaldi/Backend-gymmanagment) | API REST para gestão de academias (alunos, planos e pagamentos) | Java · Spring Boot |
+| [kafkaImplement](https://github.com/JonathanTebaldi/kafkaImplement) | Produtor e consumidor de mensagens com Apache Kafka | Java · Kafka |
+| [lista de itens](https://github.com/JonathanTebaldi/lista-de-itens) | CRUD de itens | Java |
+| [sistema-gestao-academia](https://github.com/JonathanTebaldi/sistema-gestao-academia) | Sistema de gestão de academia | C++ |
+
+---
+
+<p align="center"><i>"Código limpo sempre parece que foi escrito por alguém que se importa." — Robert C. Martin</i></p>
