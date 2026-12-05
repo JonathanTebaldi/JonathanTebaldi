@@ -25,3 +25,4 @@
   
 </div><br/>
 
+[![Gráfico](https://github-readme-activity-graph.vercel.app/graph?username=JonathanTebaldi&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true)](https://github.com/JonathanTebaldi)
