@@ -22,8 +22,6 @@
 - 🎓 Formado em **Análise e Desenvolvimento de Sistemas** — FEMA
 - 📚 Pós-graduando em **Arquitetura e Desenvolvimento Java** — FIAP
 - 🌐 Analista de Infraestrutura de Redes na **Rede Pax Pneus**
-- 🔭 Estudando atualmente: **microsserviços, mensageria com Kafka e Docker**
-- 🎯 Objetivo: atuar como **Desenvolvedor Back-end Java**
 - 📍 Assis - SP
 
 ---
